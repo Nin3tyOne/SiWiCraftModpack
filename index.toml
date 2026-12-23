@@ -1,0 +1,93 @@
+hash-format = "sha256"
+
+[[files]]
+file = "mods/Almanac-1.21.11-x-fabric-1.6.2.jar"
+hash = "60e5ef10a9997f5280b797768bb1361fb1e0d8058cbdd805c5635e4056bcf7fb"
+
+[[files]]
+file = "mods/Chunky-Fabric-1.4.55.jar"
+hash = "33cbd9bce0e3366851c4b59861043334eb7c1892248f1ef11403bbedb476bd15"
+
+[[files]]
+file = "mods/Clumps-fabric-1.21.11-29.0.0.1.jar"
+hash = "e3211208529817e5efcd0e2ee96f9c8c516e8bbade5a286cd6b8a2f4e70f6163"
+
+[[files]]
+file = "mods/ForgeConfigAPIPort-v21.11.1-mc1.21.11-Fabric.jar"
+hash = "31a0686904fad1cfdeb1d6b011ac1c2280990d6e76ac2416468147e2246b4db1"
+
+[[files]]
+file = "mods/LeavesBeGone-v21.11.0-mc1.21.11-Fabric.jar"
+hash = "62cfe3cf66a8ae5151775be5a473c07504e1311f5268a4121567100eb2c2463a"
+
+[[files]]
+file = "mods/LetMeDespawn-1.21.11-x-fabric-1.6.2.jar"
+hash = "50a7c7c2fbc1656e4488186ada7a6256927fc74ac489abdac5667f67dfc186d3"
+
+[[files]]
+file = "mods/PuzzlesLib-v21.11.13-mc1.21.11-Fabric.jar"
+hash = "1c7b062f4d4fd4c830dbaa875da01706ef85f072969191d8c1affef693a66b82"
+
+[[files]]
+file = "mods/ScalableLux-0.1.6+fabric.c25518a-all.jar"
+hash = "7a4a7371386183c755523b56b55a251d75ac2c23f40af8a4f0f8a335b05d4fc2"
+
+[[files]]
+file = "mods/armored-elytra-1.12.0.jar"
+hash = "78196bd07a1bdc2aede39ddfb2dcccaf3c7d11f63178b2d643412ab5d1edae22"
+
+[[files]]
+file = "mods/balm-fabric-1.21.11-21.11.9.1.jar"
+hash = "e957283fcf3d1a3bc1a832db74fa80b03b770eb61d2875de644e66da84bb0390"
+
+[[files]]
+file = "mods/c2me-fabric-mc1.21.11-0.4.0-alpha.0.28.jar"
+hash = "8a12da4d4ac50ddaf4849b5685c3bc4b2832442cc02f97f1be038cf855469a1e"
+
+[[files]]
+file = "mods/cloth-config-21.11.169-fabric.jar"
+hash = "a0a8ecbce599f6f478fb460ab3cd7836a44e2860d75070a5e141117020a690e5"
+
+[[files]]
+file = "mods/fabric-api-0.141.7+1.21.11.jar"
+hash = "63bcf20cf433fd6eade427be0303827b0b84c2bc48669a40037276c5e339c6be"
+
+[[files]]
+file = "mods/fabric-language-kotlin-1.14.4+kotlin.2.5.0.jar"
+hash = "d26682a52384a51f63d5e052e62d18629c4465edaa39a6d2d094046a3add277b"
+
+[[files]]
+file = "mods/ferritecore-8.2.0-fabric.jar"
+hash = "f76bd760cbf48280cc7c43180f5089a46235fa24d934a8acf3da04a664c2c715"
+
+[[files]]
+file = "mods/godwand-fabric-1.21.11-1.10.6.jar"
+hash = "239a9bcb6615dc63e8de142c43a62bdd79c2dd23e1516fe8f06c307bafb44713"
+
+[[files]]
+file = "mods/lithium-fabric-0.21.4+mc1.21.11.jar"
+hash = "5135c41da5b43cbdcb29424bde65195143ac4084e23834c8eac065942201c78b"
+
+[[files]]
+file = "mods/modmenu-17.1.0-beta.2.jar"
+hash = "e1fdd11a631fc1e4256418340c0f50b677dc9335e5cec3b9b9b11ac17817f6f0"
+
+[[files]]
+file = "mods/placeholder-api-2.8.2+1.21.10.jar"
+hash = "975c7e575c27bf6fa82baaf8cd7645051a298f74bf95cf58092b104dd21de5ed"
+
+[[files]]
+file = "mods/sodium-fabric-0.8.15+mc1.21.11.jar"
+hash = "ebacdddfc49336bfceea2ce09b8993a4d35708b0d3a1acd409d2fc2d44070026"
+
+[[files]]
+file = "mods/spark-1.10.170-fabric.jar"
+hash = "53652a6682d69b1a8924ee9ae8e61925551639ab540bd53f9814b1129435e7e5"
+
+[[files]]
+file = "mods/trade-cycling-fabric-1.21.11-1.0.23.jar"
+hash = "fc4ac3409e3a825843df0629e3789fd74f3e14c8c18e4e7a4431e393e1932aff"
+
+[[files]]
+file = "mods/voicechat-fabric-1.21.11-2.6.28.jar"
+hash = "2db3ebdac7871fff165229ba7eed0c0497791e6accae5d7c79120b410525694a"
