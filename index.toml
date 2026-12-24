@@ -69,6 +69,10 @@ file = "mods/godwand-fabric-1.21.11-1.10.6.jar"
 hash = "239a9bcb6615dc63e8de142c43a62bdd79c2dd23e1516fe8f06c307bafb44713"
 
 [[files]]
+file = "mods/godwand-progression-fabric-1.21.11-1.1.0.jar"
+hash = "b34642554839bf18d7cc09443e64ae0ce29e00a88df6282ea97743efd0cd8502"
+
+[[files]]
 file = "mods/lithium-fabric-0.21.4+mc1.21.11.jar"
 hash = "5135c41da5b43cbdcb29424bde65195143ac4084e23834c8eac065942201c78b"
 
