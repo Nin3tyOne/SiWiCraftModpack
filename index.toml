@@ -38,11 +38,11 @@ hash = "7a4a7371386183c755523b56b55a251d75ac2c23f40af8a4f0f8a335b05d4fc2"
 
 [[files]]
 file = "mods/armored-elytra-1.12.0.jar"
-hash = "07a45227c895c4adc08abe975ff4923d77fc8881638933741e8aa87512a61083"
+hash = "78196bd07a1bdc2aede39ddfb2dcccaf3c7d11f63178b2d643412ab5d1edae22"
 
 [[files]]
 file = "mods/balm-fabric-1.21.11-21.11.9.1.jar"
-hash = "5258080890126b90f2afe123737de3a77f70d3181de9c0fe461389259bae352a"
+hash = "e957283fcf3d1a3bc1a832db74fa80b03b770eb61d2875de644e66da84bb0390"
 
 [[files]]
 file = "mods/c2me-fabric-mc1.21.11-0.4.0-alpha.0.28.jar"
