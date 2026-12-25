@@ -77,6 +77,10 @@ file = "mods/lithium-fabric-0.21.4+mc1.21.11.jar"
 hash = "5135c41da5b43cbdcb29424bde65195143ac4084e23834c8eac065942201c78b"
 
 [[files]]
+file = "mods/lootr-fabric-1.21.11-1.20.34.104.jar"
+hash = "179733a1dc102404e4812d059b77637d64e8abea3288ca52237c5366fe9b237c"
+
+[[files]]
 file = "mods/modmenu-17.1.0-beta.2.jar"
 hash = "e1fdd11a631fc1e4256418340c0f50b677dc9335e5cec3b9b9b11ac17817f6f0"
 
