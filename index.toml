@@ -5,6 +5,146 @@ file = ".nojekyll"
 hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
 
 [[files]]
+file = "config/fancymenu/assets/intro.apng"
+hash = "6c690571685d4adf65f870de9b48a56c2f364b00f915d293c4640a43ad85d45a"
+
+[[files]]
+file = "config/fancymenu/assets/mpv-shot0001.jpg"
+hash = "49b8af28f90c20b47941656e76c954f7f883654dad32bfb1de562002b2559427"
+
+[[files]]
+file = "config/fancymenu/assets/music/chousenshitemiru.ogg"
+hash = "045097436a68e2949781f70d65503ecf01c6d049589e7f025d02f84b1993efa8"
+
+[[files]]
+file = "config/fancymenu/assets/music/hitoritsumugujikan.ogg"
+hash = "ab802c5bdc682245abd54484d0285a020fd9303f5ad29f8621a2b49093ad33cb"
+
+[[files]]
+file = "config/fancymenu/assets/music/ippofumidasu.ogg"
+hash = "8f46e17824d41e5ea499a62a68ee6aeba94f0c5f97bab0b523b2bde9064f5474"
+
+[[files]]
+file = "config/fancymenu/assets/music/kokoroninokorutoge.ogg"
+hash = "d12de4873d0f6d89be32bcfcfb2d7c51bc3cf0fc44a9cdb4333775b9ac357d75"
+
+[[files]]
+file = "config/fancymenu/assets/music/kousashinaiomoi.ogg"
+hash = "ed5c7de8bde8241fae344ee2ef5287eeb6ae2539745fc6a1aa5c3f69365e9dd7"
+
+[[files]]
+file = "config/fancymenu/assets/music/otosannohon.ogg"
+hash = "5a641dcfc289223616611b0b2aeba4f83747c3b909af72938fd1be939e79958d"
+
+[[files]]
+file = "config/fancymenu/assets/music/sushikiwakataru.ogg"
+hash = "48f82e4aa4ba9c925804ae99e53f6d3db87af97260fbe2bf1a4e3c8e19c29537"
+
+[[files]]
+file = "config/fancymenu/assets/music/watashinoibasho.ogg"
+hash = "45a74c37219959af2682ef80d140a0dde29e61ccccac561841fb1dec5f39f7e3"
+
+[[files]]
+file = "config/fancymenu/assets/realms_button.png"
+hash = "d99f6051fd694d41ce8b11093443f3997150857665923dae238b688b2dce1597"
+
+[[files]]
+file = "config/fancymenu/assets/realms_button_disabled.png"
+hash = "70c26ff218e5001432e0af1766d99a6d4e4f5b3134cec53fb17e8d8387356afe"
+
+[[files]]
+file = "config/fancymenu/assets/realms_button_highlighted.png"
+hash = "cda5a9f56eb36bb8edc20de578842d021034d53332eb12597d800d454a92b9af"
+
+[[files]]
+file = "config/fancymenu/assets/siwi_craft1.png"
+hash = "fe22459c82afe75cfd65563c5f3acbde538578f18dcb56690022fd876e53ac1f"
+
+[[files]]
+file = "config/fancymenu/assets/siwi_craft_logo.png"
+hash = "2403eb75f5c0496dc84e150f1903f5d6fa24cd2d0231e165b48f2f76bfea518e"
+
+[[files]]
+file = "config/fancymenu/assets/siwicraft.png"
+hash = "c26c135d615d0d84c31c5f9888c0780d60ca62c79267f9a288886b3ed49e8352"
+
+[[files]]
+file = "config/fancymenu/assets/siwicraft_logo.png"
+hash = "c7e888ec844605414738471776e46a07ceb78965fd823a6c3c60f4d56d8b9dbc"
+
+[[files]]
+file = "config/fancymenu/assets/splashtext.txt"
+hash = "1824c7758b4ec44afd3fdb8a63c6363c2b3f6548c15c0e0f50b2847ef2acde27"
+
+[[files]]
+file = "config/fancymenu/custom_gui_screens.txt"
+hash = "ff492043eaf454c46e949d5eef32ece90cc5a19feb50a161dd29a43b5732c880"
+
+[[files]]
+file = "config/fancymenu/customizablemenus.txt"
+hash = "04bc233713cb1865a30943e5c26386ca3237d605287a51882feec6cc6ae8b0c1"
+
+[[files]]
+file = "config/fancymenu/customization/title_screen_layout.txt"
+hash = "f27112da7013e425ecd780e70509c1228a11c17136da11d525e671a0798e71bf"
+
+[[files]]
+file = "config/fancymenu/customization/universal_layout.txt"
+hash = "5cec137948984a36bf6f50962abcacc1dfc3dbdcf02eb2060af8b8cd0028e717"
+
+[[files]]
+file = "config/fancymenu/layout_editor/widgets/element_layer_control.lewidget"
+hash = "cd7244a59a0e2f950603a709092fd943e38e30409c761a59f97d63bb279c1d26"
+
+[[files]]
+file = "config/fancymenu/legacy_checklist.txt"
+hash = "9a25d3dc708e43eabafce5479a13c02dae15bc7f673afb2745b8b2ba48a97dc0"
+
+[[files]]
+file = "config/fancymenu/options.txt"
+hash = "5245fcd580e40db171de73756cb7eee3b8b6cabea504e2ce393d0d0852027fe0"
+
+[[files]]
+file = "config/fancymenu/ui_themes/cherry_blossom.json"
+hash = "993c16664fe2d1b9e8ad107bf1c19c1dbb244729c403ed058ca2e54616dc5452"
+
+[[files]]
+file = "config/fancymenu/ui_themes/cozy_campfire.json"
+hash = "1e7505231b9d99e6315845043ce810dfc7004ce1d8f5a4ceddb4ecb96c03ac50"
+
+[[files]]
+file = "config/fancymenu/ui_themes/dark.json"
+hash = "ca080a805352af88f9cb67dd3e1714a0492d225bc3d69bab09be2285c8d84fe3"
+
+[[files]]
+file = "config/fancymenu/ui_themes/dark_high_contrast.json"
+hash = "54316a2b309ddb472b9133f8ccb8694dce9b57be6ebcfb3c2e9d1bbfdade3f26"
+
+[[files]]
+file = "config/fancymenu/ui_themes/light.json"
+hash = "a05e95f7b62f338049fe0045d9a6a50060d3aba52d5ab83ac1ed6ff55cac1153"
+
+[[files]]
+file = "config/fancymenu/ui_themes/light_high_contrast.json"
+hash = "7c96ba2f2cb4d59d20eaf88960de7a9308ce8a3460c4e1757e07c42e174ea65a"
+
+[[files]]
+file = "config/fancymenu/ui_themes/pumpkin_soup.json"
+hash = "7c6a5d5b19e53ca2f88371c2e867f51339b045697aab29864df5877a6bba9311"
+
+[[files]]
+file = "config/fancymenu/ui_themes/purple_void.json"
+hash = "fa63577441fd576ebac90ecf06b7ded376cbf80ca5103d398bc9a73a25c6c2c0"
+
+[[files]]
+file = "config/fancymenu/ui_themes/spooky_season.json"
+hash = "cfa46554bbb027efe3c2184a073ee652000acac2500cd5136764f901355ec0cd"
+
+[[files]]
+file = "config/fancymenu/user_variables.db"
+hash = "3d7d4cda73d6bde134a568ccbe4e8d2e7fbe701570012b71fa45acdb2258c823"
+
+[[files]]
 file = "mods/Almanac-1.21.11-x-fabric-1.6.2.jar"
 hash = "60e5ef10a9997f5280b797768bb1361fb1e0d8058cbdd805c5635e4056bcf7fb"
 
@@ -15,6 +155,14 @@ hash = "33cbd9bce0e3366851c4b59861043334eb7c1892248f1ef11403bbedb476bd15"
 [[files]]
 file = "mods/Clumps-fabric-1.21.11-29.0.0.1.jar"
 hash = "e3211208529817e5efcd0e2ee96f9c8c516e8bbade5a286cd6b8a2f4e70f6163"
+
+[[files]]
+file = "mods/EasyAnvils-v21.11.1-mc1.21.11-Fabric.jar"
+hash = "755d75e9301969d78c78148574ef981e9cddb2d132a741cc44ee39bd117a1972"
+
+[[files]]
+file = "mods/EasyMagic-v21.11.0-mc1.21.11-Fabric.jar"
+hash = "c8983580ac47a2fc1c888b4b2c3be8d9cdd537d3d3b16fd58b17f965bd04c5d4"
 
 [[files]]
 file = "mods/ForgeConfigAPIPort-v21.11.1-mc1.21.11-Fabric.jar"
@@ -53,12 +201,20 @@ file = "mods/cloth-config-21.11.169-fabric.jar"
 hash = "a0a8ecbce599f6f478fb460ab3cd7836a44e2860d75070a5e141117020a690e5"
 
 [[files]]
+file = "mods/drippyloadingscreen_fabric_3.2.1_MC_1.21.11.jar"
+hash = "d0e166f5713653ecafe511a8820ebfdfbec4c5a9cc086974ea615dc780fef816"
+
+[[files]]
 file = "mods/fabric-api-0.141.7+1.21.11.jar"
 hash = "63bcf20cf433fd6eade427be0303827b0b84c2bc48669a40037276c5e339c6be"
 
 [[files]]
 file = "mods/fabric-language-kotlin-1.14.4+kotlin.2.5.0.jar"
 hash = "d26682a52384a51f63d5e052e62d18629c4465edaa39a6d2d094046a3add277b"
+
+[[files]]
+file = "mods/fancymenu_fabric_3.11.2_MC_1.21.11.jar"
+hash = "6b0c259e292decdf4ce33b17d9d2bc288866f7a459357bff4a632c4c52328ec6"
 
 [[files]]
 file = "mods/ferritecore-8.2.0-fabric.jar"
@@ -73,12 +229,24 @@ file = "mods/godwand-progression-fabric-1.21.11-1.1.0.jar"
 hash = "b34642554839bf18d7cc09443e64ae0ce29e00a88df6282ea97743efd0cd8502"
 
 [[files]]
+file = "mods/grind-enchantments-4.1.0+1.21.11-pre2.jar"
+hash = "2779ea6efb32f621b01a1bbe986aa1c6e79d4723291cb7c7dfac2e0f3e3c8d14"
+
+[[files]]
+file = "mods/konkrete_fabric_1.9.18_MC_1.21.11.jar"
+hash = "f3b9981af032bfcbee1fe8e1f4e945d87eaebb1077e2b4cd89953516b181e61e"
+
+[[files]]
 file = "mods/lithium-fabric-0.21.4+mc1.21.11.jar"
 hash = "5135c41da5b43cbdcb29424bde65195143ac4084e23834c8eac065942201c78b"
 
 [[files]]
 file = "mods/lootr-fabric-1.21.11-1.20.34.104.jar"
 hash = "179733a1dc102404e4812d059b77637d64e8abea3288ca52237c5366fe9b237c"
+
+[[files]]
+file = "mods/melody_fabric_1.0.15_MC_1.21.11.jar"
+hash = "43133956147e24742e069cdae7025acbb801882a86b470e26d453c8481809670"
 
 [[files]]
 file = "mods/modmenu-17.1.0-beta.2.jar"
