@@ -267,7 +267,3 @@ hash = "53652a6682d69b1a8924ee9ae8e61925551639ab540bd53f9814b1129435e7e5"
 [[files]]
 file = "mods/trade-cycling-fabric-1.21.11-1.0.23.jar"
 hash = "fc4ac3409e3a825843df0629e3789fd74f3e14c8c18e4e7a4431e393e1932aff"
-
-[[files]]
-file = "mods/voicechat-fabric-1.21.11-2.6.28.jar"
-hash = "2db3ebdac7871fff165229ba7eed0c0497791e6accae5d7c79120b410525694a"
