@@ -169,6 +169,10 @@ file = "mods/ForgeConfigAPIPort-v21.11.1-mc1.21.11-Fabric.jar"
 hash = "31a0686904fad1cfdeb1d6b011ac1c2280990d6e76ac2416468147e2246b4db1"
 
 [[files]]
+file = "mods/Gamma-Utils-2.5.10+mc1.21.11.jar"
+hash = "90a1f671dd6fd784031b9d337c5966f77cdde991dada6296372f6fb4cbd1726f"
+
+[[files]]
 file = "mods/LeavesBeGone-v21.11.0-mc1.21.11-Fabric.jar"
 hash = "62cfe3cf66a8ae5151775be5a473c07504e1311f5268a4121567100eb2c2463a"
 
@@ -193,8 +197,8 @@ file = "mods/balm-fabric-1.21.11-21.11.9.1.jar"
 hash = "e957283fcf3d1a3bc1a832db74fa80b03b770eb61d2875de644e66da84bb0390"
 
 [[files]]
-file = "mods/c2me-fabric-mc1.21.11-0.4.0-alpha.0.28.jar"
-hash = "8a12da4d4ac50ddaf4849b5685c3bc4b2832442cc02f97f1be038cf855469a1e"
+file = "mods/c2me-fabric-mc1.21.11-0.3.6.0.0.jar"
+hash = "0f058d35605fcccdf197e5a90774034ae6ecdf273f34c315ddcd48f50631ddff"
 
 [[files]]
 file = "mods/cloth-config-21.11.169-fabric.jar"
@@ -221,8 +225,8 @@ file = "mods/ferritecore-8.2.0-fabric.jar"
 hash = "f76bd760cbf48280cc7c43180f5089a46235fa24d934a8acf3da04a664c2c715"
 
 [[files]]
-file = "mods/godwand-fabric-1.21.11-1.10.6.jar"
-hash = "239a9bcb6615dc63e8de142c43a62bdd79c2dd23e1516fe8f06c307bafb44713"
+file = "mods/godwand-fabric-1.21.11-1.11.2.jar"
+hash = "369097ffe6a7d618c0c1693431a030d65caf81be15824963b6b2482608abd8e5"
 
 [[files]]
 file = "mods/godwand-progression-fabric-1.21.11-1.1.0.jar"
