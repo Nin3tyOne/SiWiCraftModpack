@@ -74,7 +74,7 @@ hash = "c7e888ec844605414738471776e46a07ceb78965fd823a6c3c60f4d56d8b9dbc"
 
 [[files]]
 file = "config/fancymenu/assets/splashtext.txt"
-hash = "1824c7758b4ec44afd3fdb8a63c6363c2b3f6548c15c0e0f50b2847ef2acde27"
+hash = "b12f7bd2a99224ae7f0e818498cf8ee238a2881807f0b9a13d046ca29efb6477"
 
 [[files]]
 file = "config/fancymenu/custom_gui_screens.txt"
@@ -145,8 +145,16 @@ file = "config/fancymenu/user_variables.db"
 hash = "3d7d4cda73d6bde134a568ccbe4e8d2e7fbe701570012b71fa45acdb2258c823"
 
 [[files]]
+file = "mods/AccurateBlockPlacement-Reborn-1.4.10+mc-1.21.9-1.21.11.jar"
+hash = "ff873b5bf92734fc58a9c1e187710623f9ec97edb45ec11ff7ddf234fc348af9"
+
+[[files]]
 file = "mods/Almanac-1.21.11-x-fabric-1.6.2.jar"
 hash = "60e5ef10a9997f5280b797768bb1361fb1e0d8058cbdd805c5635e4056bcf7fb"
+
+[[files]]
+file = "mods/ArmorStatues-v21.11.1-mc1.21.11-Fabric.jar"
+hash = "9eb32ebd5cbf8e8ff78efaf08f69470cd89d58d51c08d6eadba3cfd0e95ba102"
 
 [[files]]
 file = "mods/Chunky-Fabric-1.4.55.jar"
@@ -155,6 +163,10 @@ hash = "33cbd9bce0e3366851c4b59861043334eb7c1892248f1ef11403bbedb476bd15"
 [[files]]
 file = "mods/Clumps-fabric-1.21.11-29.0.0.1.jar"
 hash = "e3211208529817e5efcd0e2ee96f9c8c516e8bbade5a286cd6b8a2f4e70f6163"
+
+[[files]]
+file = "mods/CrashAssistant-fabric-1.21.5-1.21.11-1.11.12.jar"
+hash = "44474c582d2833fcc1c689b684c2bc7bbaaaceee2d77a26406e37bd79c303e3f"
 
 [[files]]
 file = "mods/EasyAnvils-v21.11.1-mc1.21.11-Fabric.jar"
@@ -181,12 +193,28 @@ file = "mods/LetMeDespawn-1.21.11-x-fabric-1.6.2.jar"
 hash = "50a7c7c2fbc1656e4488186ada7a6256927fc74ac489abdac5667f67dfc186d3"
 
 [[files]]
+file = "mods/MouseTweaks-fabric-mc1.21.11-2.30.jar"
+hash = "e6718c6f35f6435294632b68ef8f251fe680bcd5324ffb4943daa41390c1c3c6"
+
+[[files]]
+file = "mods/Prism-1.21.11-fabric-1.1.0.jar"
+hash = "2b68556485930cf595ad12b10df3e581b2c6325aa009bbbb17d2984ffde84b80"
+
+[[files]]
 file = "mods/PuzzlesLib-v21.11.13-mc1.21.11-Fabric.jar"
 hash = "1c7b062f4d4fd4c830dbaa875da01706ef85f072969191d8c1affef693a66b82"
 
 [[files]]
 file = "mods/ScalableLux-0.1.6+fabric.c25518a-all.jar"
 hash = "7a4a7371386183c755523b56b55a251d75ac2c23f40af8a4f0f8a335b05d4fc2"
+
+[[files]]
+file = "mods/SmoothScrollingRefurbished+1.21.10-1.5.2.jar"
+hash = "9bab4308fc918db16dc93c9a459fb120c10c20865c7152b809f283e16c73f916"
+
+[[files]]
+file = "mods/appleskin-fabric-mc1.21.11-3.0.8.jar"
+hash = "04fe837be8f10bb5e6b999238594466c59bdb641a54512f19f1e67241d882ae3"
 
 [[files]]
 file = "mods/armored-elytra-1.12.0.jar"
@@ -197,8 +225,16 @@ file = "mods/balm-fabric-1.21.11-21.11.9.1.jar"
 hash = "e957283fcf3d1a3bc1a832db74fa80b03b770eb61d2875de644e66da84bb0390"
 
 [[files]]
+file = "mods/boatiview-fabric-0.0.8-1.21.11.jar"
+hash = "0f2c88285bd2bc4a4cd9d70eafb0960ab713410fbb3ed2fd0ae53cc46f07c479"
+
+[[files]]
 file = "mods/c2me-fabric-mc1.21.11-0.3.6.0.0.jar"
 hash = "0f058d35605fcccdf197e5a90774034ae6ecdf273f34c315ddcd48f50631ddff"
+
+[[files]]
+file = "mods/calcmod-1.5.0+fabric.1.21.9.jar"
+hash = "aaf6d545bbb8fc26566ee34ea7939bb699221ab510bb309ba4f6d29e3a0c19b8"
 
 [[files]]
 file = "mods/cloth-config-21.11.169-fabric.jar"
@@ -207,6 +243,26 @@ hash = "a0a8ecbce599f6f478fb460ab3cd7836a44e2860d75070a5e141117020a690e5"
 [[files]]
 file = "mods/drippyloadingscreen_fabric_3.2.1_MC_1.21.11.jar"
 hash = "d0e166f5713653ecafe511a8820ebfdfbec4c5a9cc086974ea615dc780fef816"
+
+[[files]]
+file = "mods/durabilitytooltip-1.3.0-fabric-mc1.21.11.jar"
+hash = "cb01be314d199c4bcff3a8f63079753184208e719993f2c78e593e409431b7d2"
+
+[[files]]
+file = "mods/dynamic-fps-3.11.6+minecraft-1.21.11-fabric.jar"
+hash = "42c6f5526acb29713969156018ab08ac921a0a0f37c2a79a39e3783792caa04f"
+
+[[files]]
+file = "mods/entity_model_features-3.3.17-1.21.11-fabric.jar"
+hash = "cce28fec0f249f5df440a0d7ef22afa5cffebcf5cd985e0083a087df8fced8d7"
+
+[[files]]
+file = "mods/entity_sound_features-0.8.2-1.21.9-fabric.jar"
+hash = "bc23607ffb99cd5afb066e92a17a6c275654e067bbaf035c1d5e95be8b991d3c"
+
+[[files]]
+file = "mods/entity_texture_features-7.2.11-1.21.11-fabric.jar"
+hash = "118ee8daacdc3ef5fdf37d334b480ae0ebf659e9dcf33b255b84310c2d483928"
 
 [[files]]
 file = "mods/fabric-api-0.141.7+1.21.11.jar"
@@ -225,16 +281,20 @@ file = "mods/ferritecore-8.2.0-fabric.jar"
 hash = "f76bd760cbf48280cc7c43180f5089a46235fa24d934a8acf3da04a664c2c715"
 
 [[files]]
+file = "mods/fzzy_config-0.7.7+1.21.11.jar"
+hash = "0bc70f87ac66b7577c73c0b08c23266c1f086f6e90e6b4e5930ddab1dbd74678"
+
+[[files]]
 file = "mods/godwand-fabric-1.21.11-1.11.2.jar"
 hash = "369097ffe6a7d618c0c1693431a030d65caf81be15824963b6b2482608abd8e5"
 
 [[files]]
 file = "mods/godwand-progression-fabric-1.21.11-1.1.0.jar"
-hash = "b34642554839bf18d7cc09443e64ae0ce29e00a88df6282ea97743efd0cd8502"
+hash = "ab27c3dfdfe31e9d40fec178cf8f2b38f80942360caf288334976583160b1b61"
 
 [[files]]
 file = "mods/grind-enchantments-4.1.0+1.21.11-pre2.jar"
-hash = "2779ea6efb32f621b01a1bbe986aa1c6e79d4723291cb7c7dfac2e0f3e3c8d14"
+hash = "924feb5b27fdf30eda852eb1df72eee5976f334543ca8af6e0d1730a44142068"
 
 [[files]]
 file = "mods/konkrete_fabric_1.9.18_MC_1.21.11.jar"
@@ -257,6 +317,18 @@ file = "mods/modmenu-17.1.0-beta.2.jar"
 hash = "e1fdd11a631fc1e4256418340c0f50b677dc9335e5cec3b9b9b11ac17817f6f0"
 
 [[files]]
+file = "mods/morechathistory-1.3.1.jar"
+hash = "f6032e46826b63e18c8848a3053e32652fc5298892a216a53dce66598925fc6c"
+
+[[files]]
+file = "mods/notenoughcrashes-fabric-4.4.9+1.21.11.jar"
+hash = "59465e1b13144babf8385e8aba3552b9767784cffe09df4bfb05119c010dafb7"
+
+[[files]]
+file = "mods/particle_core-0.3.2+1.21.11.jar"
+hash = "5b8aabe85226601736c65210c50ea1f45ab72b5d50a18133348a1ce1e6ee80ef"
+
+[[files]]
 file = "mods/placeholder-api-2.8.2+1.21.10.jar"
 hash = "975c7e575c27bf6fa82baaf8cd7645051a298f74bf95cf58092b104dd21de5ed"
 
@@ -265,9 +337,33 @@ file = "mods/sodium-fabric-0.8.15+mc1.21.11.jar"
 hash = "ebacdddfc49336bfceea2ce09b8993a4d35708b0d3a1acd409d2fc2d44070026"
 
 [[files]]
+file = "mods/sound-physics-remastered-fabric-1.21.11-1.5.5.jar"
+hash = "f11bd5a75916dd3bc19daaa4d1997a0ddb3f5be1e3e1bda497597590b7aa11cd"
+
+[[files]]
 file = "mods/spark-1.10.170-fabric.jar"
 hash = "53652a6682d69b1a8924ee9ae8e61925551639ab540bd53f9814b1129435e7e5"
 
 [[files]]
+file = "mods/supermartijn642configlib-1.1.8-fabric-mc1.21.11.jar"
+hash = "8dd3a361942b8e9cadef95df2c98803d23961ec3097a34af19b4ff9fe86cb3b3"
+
+[[files]]
 file = "mods/trade-cycling-fabric-1.21.11-1.0.23.jar"
 hash = "fc4ac3409e3a825843df0629e3789fd74f3e14c8c18e4e7a4431e393e1932aff"
+
+[[files]]
+file = "mods/ukulib-1.10.2+1.21.11.jar"
+hash = "3af87dbb2b84f0cb5bc21da5fa3818d22780e30c8b6c02cce7afa37847b89aaf"
+
+[[files]]
+file = "mods/ukus-armor-hud-0.10.2+mc1.21.11.jar"
+hash = "06f76fbc8351db3a60ef3312a9090c8379e82f8861eb478a6cefe503f2508758"
+
+[[files]]
+file = "mods/xaerominimap-fabric-1.21.11-26.6.2.jar"
+hash = "6bb70d330684d428a3a171a5f66f042df09c0e90bc332b0ee3fdd86e3fd70f00"
+
+[[files]]
+file = "mods/xaeroworldmap-fabric-1.21.11-1.47.2.jar"
+hash = "0509be09e85cc11fb7cf7130fbe79887fb5af80eee240567a976316fa949133f"
