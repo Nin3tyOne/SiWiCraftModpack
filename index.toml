@@ -74,7 +74,7 @@ hash = "c7e888ec844605414738471776e46a07ceb78965fd823a6c3c60f4d56d8b9dbc"
 
 [[files]]
 file = "config/fancymenu/assets/splashtext.txt"
-hash = "b12f7bd2a99224ae7f0e818498cf8ee238a2881807f0b9a13d046ca29efb6477"
+hash = "94d340a77d72345567e5c47c890bc82f4cc08103f03fb136b163e9b67d3b17f5"
 
 [[files]]
 file = "config/fancymenu/custom_gui_screens.txt"
@@ -285,8 +285,8 @@ file = "mods/fzzy_config-0.7.7+1.21.11.jar"
 hash = "0bc70f87ac66b7577c73c0b08c23266c1f086f6e90e6b4e5930ddab1dbd74678"
 
 [[files]]
-file = "mods/godwand-fabric-1.21.11-1.11.2.jar"
-hash = "369097ffe6a7d618c0c1693431a030d65caf81be15824963b6b2482608abd8e5"
+file = "mods/godwand-fabric-1.21.11-1.11.0.jar"
+hash = "225d8b70ce80f3a4b15f5e19239c46d41db2b9796f969d41da6a053902bd529f"
 
 [[files]]
 file = "mods/godwand-progression-fabric-1.21.11-1.1.0.jar"
