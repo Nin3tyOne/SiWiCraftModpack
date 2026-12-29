@@ -197,6 +197,10 @@ file = "mods/MouseTweaks-fabric-mc1.21.11-2.30.jar"
 hash = "e6718c6f35f6435294632b68ef8f251fe680bcd5324ffb4943daa41390c1c3c6"
 
 [[files]]
+file = "mods/NaturesCompass-1.21.11-2.5.0-fabric.jar"
+hash = "1de4fc1e4cec8ad7ad78fba586038dd475930dc6dc5b5d78b95be3dd95980447"
+
+[[files]]
 file = "mods/Prism-1.21.11-fabric-1.1.0.jar"
 hash = "2b68556485930cf595ad12b10df3e581b2c6325aa009bbbb17d2984ffde84b80"
 
